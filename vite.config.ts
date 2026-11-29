@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { defineConfig } from 'vitest/config';
 
-// 画面下に出すバージョン番号は package.json の version から取る
-const { version } = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf-8')) as { version: string };
+// 画面下に出す版は public/version.json から取る（「1.2」の 2 段。変更の記録も同じファイル）。
+// package.json の version は npm の決まりで 3 段にしか書けないので使わない
+const { version } = JSON.parse(readFileSync(new URL('./public/version.json', import.meta.url), 'utf-8')) as { version: string };
 
 export default defineConfig({
   base: './',

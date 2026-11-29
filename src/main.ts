@@ -59,6 +59,9 @@ app.append(
   h('footer', { class: 'site-footer' }, `v${__APP_VERSION__}`),
 );
 
+const footer = app.querySelector('.site-footer');
+if (footer) window.VersionHistory?.attach(footer, './version.json');
+
 // 公開版だけ、オフライン用のサービスワーカーを登録する
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => {
