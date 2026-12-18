@@ -1,7 +1,7 @@
 // オフラインでも使えるようにするサービスワーカー
 // - ページ（HTML）とマニフェスト: まずネットから取り、つながらなければ保存しておいたものを出す
 // - JS・CSS・画像・フォント: 保存したものをすぐ出し、裏で新しいものに入れ替える
-const CACHE = 'rnm-v3';
+const CACHE = 'rnm-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './favicon.svg', './icons/icon-192.png', './version.json', './version-history.js'];
 
 self.addEventListener('install', (event) => {
