@@ -1,7 +1,7 @@
 {
   "id": "./?app=randomnamemaker",
-  "name": "名前メーカー",
-  "short_name": "名前メーカー",
+  "name": "ランダムネーム",
+  "short_name": "ランダムネーム",
   "description": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
   "lang": "ja",
   "start_url": "./",
